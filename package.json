@@ -1,5 +1,5 @@
 {
-  "name": "skill-kit",
+  "name": "@carlosfevernova/skill-kit",
   "version": "0.1.0",
   "description": "The Vite for Claude Skills. Scaffold, validate, lint, and package Claude skills with progressive-disclosure auditing and SKILL.md schema checks.",
   "keywords": [

@@ -3,10 +3,12 @@
 **The Vite for Claude Skills.** Scaffold, validate, and package Claude skills with progressive-disclosure auditing and SKILL.md schema checks.
 
 ```bash
-npm i -g skill-kit
+npm i -g @carlosfevernova/skill-kit
 skill init my-skill
 skill validate my-skill
 ```
+
+*(The unscoped `skill-kit` name was too similar to an existing package; this one lives in the `@carlosfevernova` scope.)*
 
 ## Why this exists
 
