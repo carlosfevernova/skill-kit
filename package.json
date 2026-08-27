@@ -1,0 +1,69 @@
+{
+  "name": "skill-kit",
+  "version": "0.1.0",
+  "description": "The Vite for Claude Skills. Scaffold, validate, lint, and package Claude skills with progressive-disclosure auditing and SKILL.md schema checks.",
+  "keywords": [
+    "claude",
+    "claude-skills",
+    "anthropic",
+    "cli",
+    "skill",
+    "scaffold",
+    "validator",
+    "progressive-disclosure"
+  ],
+  "author": "Carlos F. Vernova",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "skill": "./dist/cli.cjs",
+    "skill-kit": "./dist/cli.cjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "kleur": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.0",
+    "tsup": "8.3.5",
+    "typescript": "5.6.3",
+    "vitest": "2.1.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carlosfevernova/skill-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/carlosfevernova/skill-kit/issues"
+  },
+  "homepage": "https://github.com/carlosfevernova/skill-kit",
+  "allowScripts": {
+    "esbuild@0.24.2": true,
+    "esbuild@0.21.5": true
+  }
+}
